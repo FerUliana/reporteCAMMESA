@@ -3,7 +3,9 @@
   "dias_procesados": [
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
   ],
   "parques": {
     "PEA": {
@@ -11,9 +13,9 @@
         "ARAUEO",
         "ARA2EO"
       ],
-      "produccion_mensual_mwh": 2312.09,
+      "produccion_mensual_mwh": 3361.8,
       "potencia_instalada_mw": 50.4,
-      "factor_planta_mensual": 0.6372,
+      "factor_planta_mensual": 0.5559,
       "diario": [
         {
           "fecha": "2026-12-01",
@@ -26,6 +28,14 @@
         {
           "fecha": "2026-12-03",
           "produccion_mwh": 885.95
+        },
+        {
+          "fecha": "2026-12-04",
+          "produccion_mwh": 580.39
+        },
+        {
+          "fecha": "2026-12-05",
+          "produccion_mwh": 469.32
         }
       ]
     },
@@ -33,9 +43,9 @@
       "maquinas": [
         "AR21EO"
       ],
-      "produccion_mensual_mwh": 5282.96,
+      "produccion_mensual_mwh": 7445.0,
       "potencia_instalada_mw": 99.75,
-      "factor_planta_mensual": 0.7356,
+      "factor_planta_mensual": 0.622,
       "diario": [
         {
           "fecha": "2026-12-01",
@@ -48,6 +58,14 @@
         {
           "fecha": "2026-12-03",
           "produccion_mwh": 1912.12
+        },
+        {
+          "fecha": "2026-12-04",
+          "produccion_mwh": 1216.17
+        },
+        {
+          "fecha": "2026-12-05",
+          "produccion_mwh": 945.87
         }
       ]
     },
@@ -55,9 +73,9 @@
       "maquinas": [
         "AR22EO"
       ],
-      "produccion_mensual_mwh": 6031.04,
+      "produccion_mensual_mwh": 8718.63,
       "potencia_instalada_mw": 99.4,
-      "factor_planta_mensual": 0.8427,
+      "factor_planta_mensual": 0.7309,
       "diario": [
         {
           "fecha": "2026-12-01",
@@ -70,6 +88,14 @@
         {
           "fecha": "2026-12-03",
           "produccion_mwh": 2124.3
+        },
+        {
+          "fecha": "2026-12-04",
+          "produccion_mwh": 1530.71
+        },
+        {
+          "fecha": "2026-12-05",
+          "produccion_mwh": 1156.88
         }
       ]
     }
