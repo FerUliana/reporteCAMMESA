@@ -1,6 +1,8 @@
 {
   "mes": "2026-12",
   "dias_procesados": [
+    "2026-12-01",
+    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -15,7 +17,12 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
   ],
   "parques": {
     "PEA": {
@@ -23,10 +30,18 @@
         "ARAUEO",
         "ARA2EO"
       ],
-      "produccion_mensual_mwh": 9712.67,
+      "produccion_mensual_mwh": 14237.98,
       "potencia_instalada_mw": 50.4,
-      "factor_planta_mensual": 0.5353,
+      "factor_planta_mensual": 0.535,
       "diario": [
+        {
+          "fecha": "2026-12-01",
+          "produccion_mwh": 661.29
+        },
+        {
+          "fecha": "2026-12-02",
+          "produccion_mwh": 764.85
+        },
         {
           "fecha": "2026-12-03",
           "produccion_mwh": 885.95
@@ -86,6 +101,26 @@
         {
           "fecha": "2026-12-17",
           "produccion_mwh": 372.78
+        },
+        {
+          "fecha": "2026-12-18",
+          "produccion_mwh": 859.48
+        },
+        {
+          "fecha": "2026-12-19",
+          "produccion_mwh": 618.39
+        },
+        {
+          "fecha": "2026-12-20",
+          "produccion_mwh": 652.84
+        },
+        {
+          "fecha": "2026-12-21",
+          "produccion_mwh": 293.62
+        },
+        {
+          "fecha": "2026-12-22",
+          "produccion_mwh": 674.84
         }
       ]
     },
@@ -93,10 +128,18 @@
       "maquinas": [
         "AR21EO"
       ],
-      "produccion_mensual_mwh": 20055.21,
+      "produccion_mensual_mwh": 29777.68,
       "potencia_instalada_mw": 99.75,
-      "factor_planta_mensual": 0.5585,
+      "factor_planta_mensual": 0.5654,
       "diario": [
+        {
+          "fecha": "2026-12-01",
+          "produccion_mwh": 1540.68
+        },
+        {
+          "fecha": "2026-12-02",
+          "produccion_mwh": 1830.16
+        },
         {
           "fecha": "2026-12-03",
           "produccion_mwh": 1912.12
@@ -156,6 +199,26 @@
         {
           "fecha": "2026-12-17",
           "produccion_mwh": 807.44
+        },
+        {
+          "fecha": "2026-12-18",
+          "produccion_mwh": 1785.5
+        },
+        {
+          "fecha": "2026-12-19",
+          "produccion_mwh": 1253.2
+        },
+        {
+          "fecha": "2026-12-20",
+          "produccion_mwh": 1314.4
+        },
+        {
+          "fecha": "2026-12-21",
+          "produccion_mwh": 606.18
+        },
+        {
+          "fecha": "2026-12-22",
+          "produccion_mwh": 1392.35
         }
       ]
     },
@@ -163,10 +226,18 @@
       "maquinas": [
         "AR22EO"
       ],
-      "produccion_mensual_mwh": 23518.04,
+      "produccion_mensual_mwh": 34881.05,
       "potencia_instalada_mw": 99.4,
-      "factor_planta_mensual": 0.6572,
+      "factor_planta_mensual": 0.6646,
       "diario": [
+        {
+          "fecha": "2026-12-01",
+          "produccion_mwh": 1819.07
+        },
+        {
+          "fecha": "2026-12-02",
+          "produccion_mwh": 2087.67
+        },
         {
           "fecha": "2026-12-03",
           "produccion_mwh": 2124.3
@@ -226,6 +297,26 @@
         {
           "fecha": "2026-12-17",
           "produccion_mwh": 876.09
+        },
+        {
+          "fecha": "2026-12-18",
+          "produccion_mwh": 2127.72
+        },
+        {
+          "fecha": "2026-12-19",
+          "produccion_mwh": 1447.14
+        },
+        {
+          "fecha": "2026-12-20",
+          "produccion_mwh": 1445.28
+        },
+        {
+          "fecha": "2026-12-21",
+          "produccion_mwh": 675.73
+        },
+        {
+          "fecha": "2026-12-22",
+          "produccion_mwh": 1760.4
         }
       ]
     }
