@@ -25,7 +25,11 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
   ],
   "parques": {
     "PEA": {
@@ -33,9 +37,9 @@
         "ARAUEO",
         "ARA2EO"
       ],
-      "produccion_mensual_mwh": 15941.04,
+      "produccion_mensual_mwh": 17930.87,
       "potencia_instalada_mw": 50.4,
-      "factor_planta_mensual": 0.5272,
+      "factor_planta_mensual": 0.5112,
       "diario": [
         {
           "fecha": "2026-12-01",
@@ -136,6 +140,22 @@
         {
           "fecha": "2026-12-25",
           "produccion_mwh": 491.01
+        },
+        {
+          "fecha": "2026-12-26",
+          "produccion_mwh": 476.08
+        },
+        {
+          "fecha": "2026-12-27",
+          "produccion_mwh": 510.59
+        },
+        {
+          "fecha": "2026-12-28",
+          "produccion_mwh": 458.43
+        },
+        {
+          "fecha": "2026-12-29",
+          "produccion_mwh": 544.73
         }
       ]
     },
@@ -143,9 +163,9 @@
       "maquinas": [
         "AR21EO"
       ],
-      "produccion_mensual_mwh": 33322.74,
+      "produccion_mensual_mwh": 37312.74,
       "potencia_instalada_mw": 99.75,
-      "factor_planta_mensual": 0.5568,
+      "factor_planta_mensual": 0.5374,
       "diario": [
         {
           "fecha": "2026-12-01",
@@ -246,6 +266,22 @@
         {
           "fecha": "2026-12-25",
           "produccion_mwh": 1017.79
+        },
+        {
+          "fecha": "2026-12-26",
+          "produccion_mwh": 877.33
+        },
+        {
+          "fecha": "2026-12-27",
+          "produccion_mwh": 1040.89
+        },
+        {
+          "fecha": "2026-12-28",
+          "produccion_mwh": 962.52
+        },
+        {
+          "fecha": "2026-12-29",
+          "produccion_mwh": 1109.26
         }
       ]
     },
@@ -253,9 +289,9 @@
       "maquinas": [
         "AR22EO"
       ],
-      "produccion_mensual_mwh": 38901.46,
+      "produccion_mensual_mwh": 43087.3,
       "potencia_instalada_mw": 99.4,
-      "factor_planta_mensual": 0.6523,
+      "factor_planta_mensual": 0.6228,
       "diario": [
         {
           "fecha": "2026-12-01",
@@ -356,6 +392,22 @@
         {
           "fecha": "2026-12-25",
           "produccion_mwh": 1087.85
+        },
+        {
+          "fecha": "2026-12-26",
+          "produccion_mwh": 765.82
+        },
+        {
+          "fecha": "2026-12-27",
+          "produccion_mwh": 1043.39
+        },
+        {
+          "fecha": "2026-12-28",
+          "produccion_mwh": 1077.24
+        },
+        {
+          "fecha": "2026-12-29",
+          "produccion_mwh": 1299.39
         }
       ]
     }
